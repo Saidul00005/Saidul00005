@@ -3,7 +3,7 @@
   <p><em>Software Engineer • UI/UX Designer • Full-stack Web Developer • React Native Developer • Technical Writer • SEO Specialist</em></p>
   <p><strong>🏙️ Address:</strong> Chittagong, Bangladesh.</p>
   <p>
-    <a href="https://personal-website.sh-resource.cloud/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-667eea?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+    <a href="https://personal-website.sh-resource.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-667eea?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   </p>
 </div>
 
@@ -36,7 +36,7 @@
     </tr>
     <tr>
       <td><b>Portfolio</b></td>
-      <td><a href="https://personal-website.sh-resource.cloud/works">Explore my works</a> and discover how I can contribute to your next big idea.</td>
+      <td><a href="https://personal-website.sh-resource.dev/works">Explore my works</a> and discover how I can contribute to your next big idea.</td>
     </tr>
   </table>
 </div>
@@ -520,7 +520,7 @@
       <td>
         A milestone-driven project management and delivery platform for clear intake, locked scope,
         secure payments, milestone tracking, and final asset delivery.
-        <br/><a href="https://personal-website.sh-resource.cloud/initiatives">View Initiative</a>
+        <br/><a href="https://personal-website.sh-resource.dev/initiatives">View Initiative</a>
       </td>
     </tr>
   </table>
